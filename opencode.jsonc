@@ -16,4 +16,9 @@
     "default_agent": "plan",
     "model": "openai/gpt-6-astra",
     "small_model": "openai/gpt-6-luna",
+    "models": {
+        "gpt-6-luna": {
+            "temperature": false,
+        },
+    },
 }
