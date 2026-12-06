@@ -6,8 +6,10 @@
     "provider": {
         "openai": {
             "whitelist": [
-                "gpt-6-astra",
-                "gpt-6-astra-fast",
+                "gpt-6.2-astra",
+                "gpt-6.2-astra-fast",
+                "gpt-6.2-sol",
+                "gpt-6.2-sol-fast",
                 "gpt-6-luna",
                 "gpt-6-luna-fast",
             ],
@@ -19,6 +21,6 @@
         },
     },
     "default_agent": "plan",
-    "model": "openai/gpt-6-astra",
+    "model": "openai/gpt-6.2-astra",
     "small_model": "openai/gpt-6-luna",
 }
